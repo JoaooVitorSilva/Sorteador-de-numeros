@@ -23,5 +23,15 @@ O usuário define a **quantidade de números** e o **intervalo (de/até)** e o s
 
 ---
 
+## 🚀 Possíveis Melhorias
+- Após sortear, habilitar somente o botão de Reiniciar  
+- Melhorar a simplicidade da página
 
+---
+
+## 📥 Link do Projeto
+
+https://sorteador-de-numeros-nine-tau.vercel.app
+
+💡 *Se você gostou deste projeto, deixe uma ⭐ no repositório!*
 
